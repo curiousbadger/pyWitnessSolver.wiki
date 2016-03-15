@@ -71,3 +71,9 @@ This is where the coloring really comes in handy. I love being able to see not o
 
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/rotatable_shapes_solved0.png)
 
+So now we see that the rotatable T-Shape was rotated till it's "nub" was facing left. The regular T-Shape with it's nub facing down at (1,1) got shifted up to the top of the puzzle, and the horizontal "2-Bar" was moved all the way down to the lower-left corner.
+
+Interestingly, there's another solution for this puzzle, that illustrates how a Rotatable Shape can take any orientation:
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/rotatable_shapes_solved1.png)
+
+In this case the regular T-Shape is still at the top, but the other was rotated till it's nub was facing right, and the 2-Bar got shifted to the lower-right corner. Note how the paths are different between the two solutions. This also occurs in the actual game, many Puzzles have more than 1 solution.
