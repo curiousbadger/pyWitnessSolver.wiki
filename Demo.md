@@ -1,4 +1,4 @@
-#Demo / Examples
+# Demo / Examples
 
 Ok, first let's talk about the "big S"...
 ### BEGIN SPOILER WARNING
@@ -14,14 +14,48 @@ My goal is that people can even check out and run this project without being for
 Are you still reading? You understand I'm about to potentially spoil things???
 ### END SPOILER WARNING
 
+## Shape Puzzles
+
+### Simple Shapes
 Ok, let's start out with Shape puzzles. You see a bunch of them in that area with lot's of bridges over massive pits of paint or colored water. (Obviously I haven't beat it yet so I don't know the in-game name like Bunker or Dust Palace).
 
 Let's pretend there's a puzzle like this, with entrance at the lower-left and exit at the upper-right:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_unsolved.png)
 
-**I'm going to talk about how to solve this, look away if you don't already understand how to solve this!**
+**I'm going to talk about how to solve this, look away if you don't already understand what the puzzle is asking!**
 
-So the way I think about these is that each of these "T-Shape" Squares wants to "expand" and fill up Squares that correspond to the same shape as itself. So once we've drawn the Path, we want the "expanded" Shapes to form a Partition of the Squares bounded by the Path. Like so:
+So the way I think about these is that each of these "T-Shape" Squares wants to "expand" and fill up Squares that correspond to the same shape as itself. 
+
+TODO: This needs to become the glossary.  
+Let's try to state this more formally by defining some terms:
+* Node: ...
+* Graph: ...
+* Grid: A special type of Graph in which the Node positions can all be described in (x,y) coordinates. The most common type of Puzzle in the game by far.
+* Square: A Node in the Inner Grid. These often have symbols on them that determine the rules of the puzzle.  
+    TODO: From the perspective of the Outer Grid I think this is a called a Hole or [Chordless Cycle](http://mathworld.wolfram.com/ChordlessCycle.html)
+* Partition: A sub-set of Squares bounded by the Path and the edges of the Puzzle itself.  
+    Note that this can be the entire Puzzle in cases when the Path just goes around an outer edge.  
+    TODO: I believe the technical term here is [Induced Subgraph](http://mathworld.wolfram.com/Vertex-InducedSubgraph.html).  
+* Shape: ...
+
+So once we've drawn the Path, we want the "projected" Shapes to form a Partition of the Squares bounded by the Path. Like so:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_solved.png)
 
-So as you can see, not only do we see the solution Path, but we also colored the squares that each "T-Shape" filled, which is a nice visual cue.
+So as you can see, not only do we see the solution Path, but we also colored the squares that each T-Shape filled, which is a nice visual cue.
+
+Now this is a very straightforward example. Each Shape was able to expand into other Squares, and one of the Squares it expanded into was the one that contained it's symbol. (Clear as mud?) So for instance, the "T-Shape" in the lower-left Square (0,0) was projected onto:
+(0,0) (0,1) (0,2) (1,1)
+
+However, that's not always the case. **Look away if you thought that was always the case ;)**
+
+### Moveable Shapes
+
+So now let's just swap two of the shapes.
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_moveable_unsolved.png)
+
+Now, there's no way for the T-Shape at Square (0,0) to be projected **onto** (0,0) and still be on the Puzzle. This doesn't have anything to do with potential Path solutions, you literally cannot put that Shape completely on the Puzzle and have it touch (0,0).
+
+The answer is that the "projection" of the Shape itself can move around within the Partition, but the relative arrangement of the projection must be maintained. IOW, you can't "break" the T-Shape and rearrange it into a 4-Square line, no matter how badly you will want to ;)
+
+Let's look at the solution here:
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_moveable_solved.png)
