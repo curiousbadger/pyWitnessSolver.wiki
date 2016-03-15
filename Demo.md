@@ -59,3 +59,15 @@ The answer is that the "projection" of the Shape itself can move around within t
 
 Let's look at the solution here:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_moveable_solved.png)
+
+Notice that this looks exactly like the first solution, and that's because it is :) The only difference is how the T-Shapes were arranged within the Puzzle.
+
+### Rotatable Shapes
+
+**If you don't understand what the T-Shape in the top-right Square means, please stop reading!**
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/rotatable_shapes_unsolved.png)
+
+This is where the coloring really comes in handy. I love being able to see not only where each shape was placed, but how it was rotated as well.
+
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/rotatable_shapes_solved0.png)
+
