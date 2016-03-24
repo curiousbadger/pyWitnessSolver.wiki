@@ -1,21 +1,12 @@
 # Spoilers
 Yup, this is where the solved puzzles are.
 
+![Spoiler Alert](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Spoiler-ALERT_c_94101.jpg)
+
 Shield your eyes! Retreat!
 
 I warned you!
 
 # Bunker
 
-This is the area that originally got me interested in writing a program to solve the puzzles. You are first presented with Grids in which some of the inner Squares have a blob of color, or a "rule color". The first few are small 4x4 Grids with only a couple of squares filled in with color. 
-
 ![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
-
-After a bit of trial and error you find out that you can draw any Path from the lower-left corner to the upper-right, as long as none of the Squares are "touching" Squares of a different color. Or stated another way: each Partition of Squares defined by the Path must have 0 or 1 "rule colors". (The empty blue Squares don't count either way). 
-
-Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
-
-But, the last time I worked with Graphs was college, and even then we spent way more time on Trees. But, I did remember hearing a presentation by [Dr. Xiaowei Xu](https://plus.google.com/108067642796291951215) on some research he was doing into graphing genes and specifically genetic disease indicators. He was truly passionate about the power of Graphs and other types of networks to describe and analyze complex problems. Plus, they were just beautiful to look at, and that never hurts ;)
-
-So, when [The Witness](http://the-witness.net/) came out, it seemed like the perfect excuse to play with tons and tons of Graphs!
-
