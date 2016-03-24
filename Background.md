@@ -32,10 +32,13 @@ But then eventually you get to puzzles like this:
 
 I took a few dozen (or more) passes at this in-game with no success. I went on vacation the next day but couldn't get this puzzle out of my head. For me, the puzzles in this game can be roughly split into two categories:
 
-1. Puzzles I can't solve because I don't understand the underlying mechanic or "rule system"
-1. Puzzles I can't solve even though I know exactly what the rules are, because the number of possibilities too big for my brain.
+1. Puzzles I can't solve because I don't understand the underlying mechanic or "rule system".
 
-For example, there are 79,384 possible Paths you could draw on this 6x5 Grid. Now, some Paths are obviously wrong, even to the eye. You know that any solution Path must run directly between adjacent, differently colored Squares. There are 3 places on this puzzle where different colors are "touching".
+These are the ones that I love. 
+
+2. Puzzles I can't solve even though I know exactly what the rules are, because the number of possibilities is too big for my brain.
+
+For example, there are 79,384 possible Paths you could draw on this 6x5 Grid. Now, some Paths are obviously wrong, even to the eye. You know that any solution Path must run directly between adjacent, differently colored Squares. There are 3 places on this puzzle where different colors are directly next to each other. If you filter out all Paths that don't traverse those 3 Edges, it brings the number of options down to 4,666. Better, but still enough to get me wondering how hard it would be to throw together a brute-force solution... ;)
 
 Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
 
