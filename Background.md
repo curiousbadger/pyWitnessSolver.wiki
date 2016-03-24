@@ -19,4 +19,6 @@ Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, thi
 
 But, the last time I worked with Graphs was college, and even then we spent way more time on Trees. But, I did remember hearing a presentation by [Dr. Xiaowei Xu](https://plus.google.com/108067642796291951215) on some research he was doing into graphing genes and specifically genetic disease indicators. He was truly passionate about the power of Graphs and other types of networks to describe and analyze complex problems. Plus, they were just beautiful to look at, and that never hurts ;)
 
-So, when [The Witness](http://the-witness.net/) came out, it seemed like the perfect excuse to play with tons and tons of Graphs!
+So, when [The Witness](http://the-witness.net/) came out, it seemed like the perfect excuse to play with tons and tons of Graphs! I've been doing mainly SQL the past few years. I love it, and I've learned a ton about databases, but sometimes you just get the itch to code in a more "traditional" language, you know? I've always loved Python, ever since reading [this comic](https://xkcd.com/353/), so I decided to give it a whack.
+
+
