@@ -13,3 +13,6 @@ This is the area that originally got me interested in writing a program to solve
 
 After a bit of trial and error you find out that you can draw any Path from the lower-left corner to the upper-right, as long as none of the Squares are "touching" Squares of a different color. Or stated another way: each Partition of Squares defined by the Path must have 0 or 1 "rule colors". (The empty blue Squares don't count either way). 
 
+Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
+
+But, the last time I worked with Graphs was college, and even then we spent way more time on Trees. But, I did remember hearing a presentation by [Dr. Xiaowei Xu](https://plus.google.com/108067642796291951215)
