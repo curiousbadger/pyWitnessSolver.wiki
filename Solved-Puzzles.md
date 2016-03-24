@@ -9,6 +9,6 @@ I warned you!
 
 This is the area that originally got me interested in writing a program to solve the puzzles. You are first presented with Grids in which some of the inner Squares have a blob of color...
 
-![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_unsolved.png)
+![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
 
 
