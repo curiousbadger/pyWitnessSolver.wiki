@@ -6,7 +6,3 @@ Yup, this is where the solved puzzles are.
 Shield your eyes! Retreat!
 
 I warned you!
-
-# Bunker
-
-![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
