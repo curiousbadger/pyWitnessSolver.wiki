@@ -1,7 +1,7 @@
 # Spoilers
 This page gives the background of how and why I wanted to start this project. It will have solved puzzles though so... you know...
 
-[Spoiler Alert](http://img.memecdn.com/Spoiler-ALERT_c_94101.jpg)
+![Spoiler Alert](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Spoiler-ALERT_c_94101.jpg)
 
 Shield your eyes! Retreat!
 
