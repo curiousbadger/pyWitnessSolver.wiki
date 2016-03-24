@@ -28,6 +28,13 @@ But then eventually you get to puzzles like this:
 
 ![Bunker Color Puzzle 8 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker8_unsolved.jpg)
 
+I took a few dozen (or more) passes at this in-game with no success. I went on vacation the next day but couldn't get this puzzle out of my head. For me, the puzzles in this game can be roughly split into two categories:
+
+1. Puzzles I can't solve because I don't understand the underlying mechanic or "rule system"
+1. Puzzles I can't solve even though I know exactly what the rules are, because the number of possibilities to big for my brain.
+
+ 
+
 Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
 
 But, the last time I worked with Graphs was college, and even then we spent way more time on Trees. But, I did remember hearing a presentation by [Dr. Xiaowei Xu](https://plus.google.com/108067642796291951215) on some research he was doing into graphing genes and specifically genetic disease indicators. He was truly passionate about the power of Graphs and other types of networks to describe and analyze complex problems. Plus, they were just beautiful to look at, and that never hurts ;)
