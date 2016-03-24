@@ -24,7 +24,7 @@ Now, this one is not that tough. And I'm sure that you (clever reader that you a
 
 The Witness does a fantastic job of presenting you with a smooth grade of puzzle difficulty, and so next you're doing the same puzzle except that now the middle 4 squares are rotated 90 degrees. Now the yellow and white squares need to be split horizontally, so this one is harder to eyeball.
 
-#TODO: Bunker Color Puzzle 7 image
+\#TODO: Bunker Color Puzzle 7 image
 
 But then eventually you get to puzzles like this:
 
