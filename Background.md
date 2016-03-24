@@ -14,7 +14,9 @@ This is the area that originally got me interested in writing a program to solve
 ![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
 
 
-After a bit of trial and error you find out that you can draw any Path from the lower-left corner to the upper-right, as long as none of the Squares are "touching" Squares of a different color. Or stated another way: each Partition of Squares defined by the Path must have 0 or 1 "rule colors". (The empty blue Squares don't count either way). 
+After a bit of trial and error you find out that you can draw any Path from the lower-left corner to the upper-right, as long as none of the Squares are grouped with Squares of a different color. You don't have to have *all* the Squares of a certain color in one group either, and of course that's a twist they throw out later once you think you have the logic down ;)
+
+Stated another way: each Partition of Squares defined by the Path must have exactly 0 or 1 "rule colors". (The empty blue Squares don't count either way). 
 
 Now, this one is not that tough. And I'm sure that you (clever reader that you are) could solve it in your mind in just a few seconds. The colors are all lined up in nice, neat columns! We could just slice this thing up vertically and be done.
 
@@ -31,9 +33,9 @@ But then eventually you get to puzzles like this:
 I took a few dozen (or more) passes at this in-game with no success. I went on vacation the next day but couldn't get this puzzle out of my head. For me, the puzzles in this game can be roughly split into two categories:
 
 1. Puzzles I can't solve because I don't understand the underlying mechanic or "rule system"
-1. Puzzles I can't solve even though I know exactly what the rules are, because the number of possibilities to big for my brain.
+1. Puzzles I can't solve even though I know exactly what the rules are, because the number of possibilities too big for my brain.
 
- 
+For example, there are 79,384 possible Paths you could draw on this 6x5 Grid. Now, some Paths are obviously wrong, even to the eye. You know that any solution Path must run directly between adjacent, differently colored Squares. There are 3 places on this puzzle where different colors are "touching".
 
 Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
 
