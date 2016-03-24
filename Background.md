@@ -13,12 +13,18 @@ This is the area that originally got me interested in writing a program to solve
 
 ![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
 
+
 After a bit of trial and error you find out that you can draw any Path from the lower-left corner to the upper-right, as long as none of the Squares are "touching" Squares of a different color. Or stated another way: each Partition of Squares defined by the Path must have 0 or 1 "rule colors". (The empty blue Squares don't count either way). 
 
+Now, this one is not that tough. And I'm sure that you (clever reader that you are) could solve it in your mind in just a few seconds. The colors are all lined up in nice, neat columns! We could just slice this thing up vertically and be done.
+
+![Bunker Color Puzzle 6 Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved.jpg)
+
+The Witness does a fantastic job of presenting you with a smooth grade of puzzle difficulty, and 
 Now, if you know much about Graph Theory, you're probably thinking: "Ah yes, this is a simple problem. The Path slices the original Graph into sub-Graphs. Count the distinct rule colors in each sub-Graph."
 
 But, the last time I worked with Graphs was college, and even then we spent way more time on Trees. But, I did remember hearing a presentation by [Dr. Xiaowei Xu](https://plus.google.com/108067642796291951215) on some research he was doing into graphing genes and specifically genetic disease indicators. He was truly passionate about the power of Graphs and other types of networks to describe and analyze complex problems. Plus, they were just beautiful to look at, and that never hurts ;)
 
 So, when [The Witness](http://the-witness.net/) came out, it seemed like the perfect excuse to play with tons and tons of Graphs! I've been doing mainly SQL the past few years. I love it, and I've learned a ton about databases, but sometimes you just get the itch to code in a more "traditional" language, you know? I've always loved Python, ever since reading [this comic](https://xkcd.com/353/), so I decided to give it a whack.
 
-
+My initial implementation used only Nodes and Graphs, and it got the job done.
