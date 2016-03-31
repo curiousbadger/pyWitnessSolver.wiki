@@ -41,9 +41,9 @@ Let's try to state this more formally by defining some terms:
 So once we've drawn the Path, we want the "projected" Shapes to form a Partition of the Squares bounded by the Path. Like so:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_solved.png)
 
-So as you can see, not only do we see the solution Path, but we also colored the squares that each T-Shape filled, which is a nice visual cue.
+So as you can see, not only do we see the solution Path, but we also overlayed each T-Shape in it's "projected" form, which is a nice visual cue.
 
-Now this is a very straightforward example. Each Shape was able to expand into other Squares, and one of the Squares it expanded into was the one that contained it's symbol. (Clear as mud?) So for instance, the "T-Shape" in the lower-left Square (0,0) was projected onto:
+Now, this is a very straightforward example. Each Shape was able to expand into other Squares, and one of the Squares it expanded into was the one that contained it's symbol. (Clear as mud?) So for instance, the "T-Shape" in the lower-left Square (0,0) was projected onto:
 (0,0) (0,1) (0,2) (1,1)
 
 However, that's not always the case. **Look away if you thought that was always the case ;)**
