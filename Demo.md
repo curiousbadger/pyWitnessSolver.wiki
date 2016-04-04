@@ -14,6 +14,17 @@ My goal is that people can even check out and run this project without being for
 Are you still reading? You understand I'm about to potentially spoil things???
 ### END SPOILER WARNING
 
+## Into
+Every puzzle in this game (that I have seen) involves drawing Paths through Puzzles that are laid out on flat Panels. The first few are simple mazes. Here is one of the first Panels in the game:
+
+![Simple Maze Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_moveable_unsolved.png)
+
+The Entrance Nodes are circular and slightly wider than the Paths, the Exit Nodes are rounded half-circles at the end of Paths. 
+
+
+There are usually only 1 Entrance and Exit Node per Panel, but there are puzzles with 2 Entrances and 5 Exits, 
+
+## Color Puzzles
 ## Shape Puzzles
 
 ### Simple Shapes
