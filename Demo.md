@@ -1,3 +1,5 @@
+
+
 # Demo / Examples
 
 Ok, first let's talk about the "big S"...
@@ -15,22 +17,57 @@ Are you still reading? You understand I'm about to potentially spoil things???
 ### END SPOILER WARNING
 
 ## Intro
+
 Every puzzle in this game (that I have seen) involves drawing Paths through Puzzles that are laid out on flat Panels. The first few are simple mazes. Here is one of the first Panels in the game:
 
 ![Simple Maze Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/simple_maze_unsolved.jpg)
 
-Click [here to see the solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/simple_maze_solved.jpg)
+[Click here to see the solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/simple_maze_solved.jpg)
 The Entrance Nodes are circular and slightly wider than the Paths, the Exit Nodes are rounded half-circles at the end of Paths. 
 
-There are usually only 1 Entrance and Exit Node per Panel, but there are puzzles with (for example) 2 Entrances and 5 Exits.
+There are usually only 1 Entrance and Exit Node per Panel, but there are puzzles with (for example) 2 Entrances and 5 Exits. For example, here is another early puzzle that has two Entrance Nodes and one Exit:
+![Multi Entrance Exit Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/multi_ent_exit_unsolved.jpg)
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/multi_ent_exit_solved.jpg)
+
+The grey hexagons are examples of what I call Rule Symbols. These in particular mean: "you must draw draw the Path through me". In this case, only one Entrance Node will actually allow you to reach the Exit and cover all the hexagons. You can try drawing a path that doesn't cover them, but you won't actually be able to submit the solution. The uncovered hexagons "blink red"; you hear a low, brash noise universally understood to mean "Nope!", and the Path will disappear.
+
+This "blinking red" mechanic is fundamental to the game. At no point are *any* of the Rule Symbols explained to the user via text or voice-over, so starting out you learn by trial and error. Rule mechanics are generally introduced via progressively harder iterations in a "Tutorial Bank".
+![Tutorial Bank Example](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/tutorial_bank.jpg)
+
+Once you get to more difficult puzzles, they may *not* show you the symbol rules you have violated by blinking red. This is important, because often you come across puzzles with symbols you have never seen. If you fail but don't see anything blinking, there is probably a Tutorial Bank you haven't found yet. The game world is set on a large island, so early in the game you are constantly coming across new symbols. The feeling of learning a new mechanic and realizing you can now solve something clear across the island is incredibly fun :)
+
+Let's look at some of the other common Rule Symbols.
+ 
 
 ## Color Puzzles
+
+These puzzles have blobs of paint on some of the the interior Squares. The objective is to draw a Path such that all distinct colors are segregated. Here is the in-game puzzle and my rendering for comparison:
+
+![Bunker 2](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker2_unsolved_combined.jpg)
+
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker2_solved_combined.jpg)
+
+The only difference worth calling out is that right now I'm putting colored dots on the Entrance and Exit Nodes.
+
+Not too difficult, right? Here's the first one that might take a little thought:
+
+![Bunker 6](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_unsolved_combined.jpg)
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker6_solved_combined.jpg)
+
+Not too bad once you split them up vertically. I remember thinking "Hmm, rotating the middle 4 Squares by 90 degrees would make that interesting..." And of course, here's the very next puzzle:
+
+![Bunker 7](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker7_unsolved_combined.jpg)
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker7_solved_combined.jpg)
+
+Here's the puzzle that made me decide to write this program, you can read more about in the [[Background section|Background]].
+
+![Bunker 8](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker8_unsolved_combined.jpg "If you can eyeball this, you may be too smart for this project ;)")
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Bunker8_solved_combined.jpg)
+
 ## Shape Puzzles
 
-### Simple Shapes
-Ok, let's start out with Shape puzzles. You see a bunch of them in that area with lot's of bridges over massive pits of paint or colored water. (Obviously I haven't beat it yet so I don't know the in-game name like Bunker or Dust Palace).
+So colors are pretty straightforward, Shapes were a lot trickier for me to get my head around.
 
-Let's pretend there's a puzzle like this, with entrance at the lower-left and exit at the upper-right:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_unsolved.png)
 
 **I'm going to talk about how to solve this, look away if you don't already understand what the puzzle is asking!**
