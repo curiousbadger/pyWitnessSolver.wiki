@@ -6,3 +6,6 @@ Yup, this is where the solved puzzles are.
 Shield your eyes! Retreat!
 
 I warned you!
+
+Under construction...
+Visit the [[Demo]] page for now.
