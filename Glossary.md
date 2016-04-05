@@ -1,4 +1,5 @@
-Let's try to state this more formally by defining some terms:
+Under (heavy) construction.
+
 * Node: ...
 * Graph: ...
 * Grid: A special type of Graph in which the Node positions can all be described in (x,y) coordinates. The most common type of Puzzle in the game by far.
