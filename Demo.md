@@ -59,7 +59,7 @@ Here's the puzzle that made me decide to write this program, which you can read 
 
 Colors are pretty straightforward, Shapes were a lot trickier for me to get my head around once I got past the Tutorial Bank puzzles. Here's an example:
 
-![Simple Shape Example](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Shape3_unsolved_combined.jpg)
+![Simple Shape Example](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Shape3_unsolved_combined.jpg)  
 [Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Shape3_solved_combined.jpg)
 
 So this is fairly straightforward, draw that 3-Block "L" Shape in the Puzzle itself. Let's look at a made-up example with a few more shapes.
@@ -70,12 +70,16 @@ So the way I think about these is that each of these "T-Shape" Squares wants to 
 
 
 So once we've drawn the Path, we want the "projected" Shapes to form a Partition of the Squares bounded by the Path. Like so:
-![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_solved.png)
 
-So as you can see, not only do we see the solution Path, but we also overlayed each T-Shape in it's "projected" form, which is a nice visual cue.
+![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_solved.png)
 
 Now, this is a very straightforward example. Each Shape was able to expand into other Squares, and one of the Squares it expanded into was the one that contained it's symbol. (Clear as mud?) So for instance, the "T-Shape" in the lower-left Square (0,0) was projected onto:
 (0,0) (0,1) (0,2) (1,1)
+
+So as you can see, not only do we see the solution Path, but we also overlayed each T-Shape in it's "projected" form, which is a nice visual cue.  
+*EDIT*: I just realized that this is a bit confusing since the lower right Partition looks like it has a thin "ghost" T-Shape inside it. This actually is indicating that those 3 Squares were never inspected, so they are still "linked" by their Edges. The algorithm I use to build the Partitions cuts those Edges to avoid duplication of effort, but it has the nice side-effect of showing you that the program didn't waste time in a Partition with no Rule Squares. I need to include an example that's not symmetrical to make this more clear...
+
+
 
 However, that's not always the case.
 
@@ -86,7 +90,7 @@ So now let's just swap two of the shapes.
 
 Now, there's no way for the T-Shape at Square (0,0) to be projected **onto** (0,0) and still be on the Puzzle. This doesn't have anything to do with potential Path solutions, you literally cannot put that Shape completely on the Puzzle and have it touch (0,0).
 
-The answer is that the "projection" of the Shape itself can move around within the Partition, but the relative arrangement of the projection must be maintained. IOW, you can't "break" the T-Shape and rearrange it into a 4-Square line, no matter how badly you will want to ;)
+The answer is that the "projection" of the Shape itself can move around within the Partition, but the relative arrangement of the projected Shape must be maintained. IOW, you can't "break" the T-Shape and rearrange it into (say) a 4-Square line, no matter how badly you will want to ;)
 
 Let's look at the solution here:
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_moveable_solved.png)
@@ -126,5 +130,5 @@ Here's a late-game puzzle combining Colors and Shapes.
 Here's a **bugger** of a puzzle that is actually 7 separate puzzles that all have to be solved at once. I was able to hack it by finding a sort-of "greatest common factor" across the puzzles.
 
 ![Mountain Multi Puzzle](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainMultiPuzzle_6x6RectGridGraph.png)  
-[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainMultiPuzzle_6x6RectGridGraph.png)
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainMultiPuzzle_6x6RectGridGraph0.png)
 
