@@ -109,3 +109,22 @@ Interestingly, there's another solution for this puzzle, that illustrates how a 
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/rotatable_shapes_solved1.png)
 
 In this case the regular T-Shape is still at the top, but the other was rotated till it's nub was facing right, and the 2-Bar got shifted to the lower-right corner. Note how the paths are different between the two solutions. This also occurs in the actual game, many Puzzles have more than 1 solution.
+
+# Advanced Puzzles
+
+Here are some examples of more complicated puzzles that combine different rules.
+
+A treehouse puzzle combining Rule "Suns" (which are somewhat similar to Colors) and Shapes (regular and rotatable). Note that the Entrance and Exit "Nodes" are actually Edges here, which I hacked for now.
+ 
+![Treehouse Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/TrehouseUnkown0_unsolved_combined.jpg)  
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/TrehouseUnkown0_solved_combined.jpg)
+
+Here's a late-game puzzle combining Colors and Shapes.  
+![Mountain Cabinet 0](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainCabinet0_6x6RectGridGraph.png)  
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainCabinet0_6x6RectGridGraph0.png)
+
+Here's a **bugger** of a puzzle that is actually 7 separate puzzles that all have to be solved at once. I was able to hack it by finding a sort-of "greatest common factor" across the puzzles.
+
+![Mountain Multi Puzzle](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainMultiPuzzle_6x6RectGridGraph.png)  
+[Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/MountainMultiPuzzle_6x6RectGridGraph.png)
+
