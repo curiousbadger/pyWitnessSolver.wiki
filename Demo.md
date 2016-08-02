@@ -15,6 +15,7 @@ Every puzzle in this game (that I have seen) involves drawing Paths through Puzz
 ![Simple Maze Unsolved](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/simple_maze_unsolved.jpg)
 
 [Click here to see the solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/simple_maze_solved.jpg)
+
 The Entrance Nodes are circular and slightly wider than the Paths, the Exit Nodes are rounded half-circles at the end of Paths. 
 
 There are usually only 1 Entrance and Exit Node per Panel, but there are puzzles with (for example) 2 Entrances and 5 Exits. For example, here is another early puzzle that has two Entrance Nodes and one Exit:
@@ -62,7 +63,7 @@ Colors are pretty straightforward, Shapes were a lot trickier for me to get my h
 ![Simple Shape Example](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Shape3_unsolved_combined.jpg)  
 [Click here for solution.](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/solutions/Shape3_solved_combined.jpg)
 
-So this is fairly straightforward, draw that 3-Block "L" Shape in the Puzzle itself. Let's look at a made-up example with a few more shapes.
+The trick here is to draw that 3-Block "L" Shape in the Puzzle itself. Let's look at a made-up example with a few more shapes.
 
 ![](https://github.com/curiousbadger/pyWitnessSolver/blob/development/img/example/3_tshapes_unsolved.png)
 
